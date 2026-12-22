@@ -85,7 +85,7 @@ repository
 for the structural comparison. They are not covered by this repository's
 licence. If you use them, please cite:
 
-- Zhang et al. (2023), Growth Optimizer, *Mathematics* 11(8):1928
+- Zhang et al. (2023), Growth Optimizer, *Knowledge-Based Systems* 261:110206
 - Kaveh & Biabani Hamedani (2024), IHGO, *Computers & Structures* 303:107496
 
 See `ATTRIBUTION.md` for the per-file provenance table.

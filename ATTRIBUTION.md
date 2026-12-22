@@ -21,9 +21,10 @@ Source: https://github.com/K-BiabaniHamedani/Improved-Hybrid-Growth-Optimizer
 
 Original papers to cite:
 
-- Zhang, Z. et al. (2023). Growth Optimizer: a powerful metaheuristic
-  algorithm for solving global optimization problems. *Mathematics*,
-  11(8), 1928.
+- Zhang, Q., Gao, H., Zhan, Z.-H., Li, J., & Zhang, H. (2023). Growth
+  Optimizer: a powerful metaheuristic algorithm for solving continuous and
+  discrete global optimization problems. *Knowledge-Based Systems*, 261,
+  110206. https://doi.org/10.1016/j.knosys.2022.110206
 - Kaveh, A., & Biabani Hamedani, K. (2024). A hybridization of growth
   optimizer and improved arithmetic optimization algorithm and its
   application to discrete structural optimization. *Computers &
