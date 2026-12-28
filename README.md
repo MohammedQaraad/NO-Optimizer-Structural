@@ -1,5 +1,7 @@
 # NO — Nemertea Optimization: Structural Optimization Benchmarks
 
+![Graphical abstract of Nemertea Optimization: each worm searches by taxis (chemotaxis, mechanotaxis with the one-fifth rule) until its own stagnation counter reaches S_c, then switches to a strike with an escape jump on a miss](docs/graphical_abstract.png)
+
 MATLAB code for the discrete structural-optimization experiments in the
 paper *Nemertea Optimization: a single-parameter bio-inspired metaheuristic
 for global optimization and discrete structural design*.
